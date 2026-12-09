@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name: Download source
+      - name: Checkout source
         uses: actions/checkout@v4
         with:
           submodules: recursive
@@ -27,17 +27,17 @@ jobs:
 
       - name: Install Android components
         run: |
-          sdkmanager "platforms;android-36"
-          sdkmanager "build-tools;36.0.0"
-          sdkmanager "ndk;27.2.12479018"
-          sdkmanager "cmake;3.22.1"
+          sdkmanager --install "platforms;android-36"
+          sdkmanager --install "build-tools;36.0.0"
+          sdkmanager --install "ndk;27.2.12479018"
+          sdkmanager --install "cmake;3.22.1"
 
       - name: Build APK
         run: |
           chmod +x gradlew
           ./gradlew --no-daemon :TMessagesProj_AppStandalone:assembleAfatDebug
 
-      - name: Save APK
+      - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: MonoGram-debug
