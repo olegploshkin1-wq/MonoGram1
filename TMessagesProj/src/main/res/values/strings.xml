@@ -28,15 +28,15 @@
     <string name="WrongNumberFormat">Wrong format</string>
     <string name="ShortNumberInfo">The number you provided is too short for **%1$s**:\n\n**%2$s**\n\nPlease enter the correct number including your country code.</string>
     <string name="EditNumber">Edit number</string>
-    <string name="DidNotGetTheCodeInfo">If you didn\'t get the code by SMS or call, please check your **cellular data settings** and phone number:\n\n**%1$s**\n\nYour remaining options are to try another number or to contact Telegram Support. Tap **Help** to send us the technical details so that we can identify the problem.</string>
+    <string name="DidNotGetTheCodeInfo">If you didn\'t get the code by SMS or call, please check your **cellular data settings** and phone number:\n\n**%1$s**\n\nYour remaining options are to try another number or to contact MonoGram Support. Tap **Help** to send us the technical details so that we can identify the problem.</string>
     <string name="DidNotGetTheCodeHelpButton">Help</string>
     <string name="DidNotGetTheCodeEditNumberButton">Edit number</string>
     <!--code enter view-->
     <string name="YourCode">Phone verification</string>
     <string name="SentSmsCode">We’ve sent an SMS with an activation code to your phone **%1$s**.</string>
-    <string name="SentAppCode">We\'ve sent the code to the **Telegram** app on your other device.</string>
-    <string name="SentAppCodeWithPhone">We\'ve sent the code to the **Telegram** app for %1$s on your other device.</string>
-    <string name="SentAppCodeTitle">Check your Telegram messages</string>
+    <string name="SentAppCode">We\'ve sent the code to the **MonoGram** app on your other device.</string>
+    <string name="SentAppCodeWithPhone">We\'ve sent the code to the **MonoGram** app for %1$s on your other device.</string>
+    <string name="SentAppCodeTitle">Check your MonoGram messages</string>
     <string name="SentFragmentCode">Get the code for %1$s in the Anonymous Numbers section on Fragment.</string>
     <string name="SentSmsCodeTitle">Enter code</string>
     <string name="OpenFragment">Open Fragment</string>
@@ -173,7 +173,7 @@
     <string name="NoResultFoundFor">No results found for \"%s\".</string>
     <string name="NoResultFoundForTag">No results found for %s</string>
     <string name="NoResultFoundFor2">There were no results for \"%s\".\nTry a new search.</string>
-    <string name="NoChats">Welcome to Telegram</string>
+    <string name="NoChats">Welcome to MonoGram</string>
     <string name="RecentlyViewed">Recently viewed</string>
     <string name="RecentlyViewedHide">HIDE</string>
     <string name="NoChatsHelp">Start messaging by tapping the pencil button in the bottom right corner.</string>
@@ -421,11 +421,11 @@
     <string name="ImportedInfo">This message was imported from another app. We can\'t guarantee it\'s real.</string>
     <string name="ImportUploading">Importing messages and media... **%d%%**</string>
     <string name="ImportImportingTitle">Importing chat</string>
-    <string name="ImportImportingInfo">Please keep Telegram open\nuntil the import is completed.</string>
+    <string name="ImportImportingInfo">Please keep MonoGram open\nuntil the import is completed.</string>
     <string name="ImportCount">%1$s of %2$s</string>
     <string name="ImportDone">Done</string>
     <string name="ImportDoneTitle">Chat imported successfully!</string>
-    <string name="ImportDoneInfo">Save space on your device by importing more chats to Telegram.</string>
+    <string name="ImportDoneInfo">Save space on your device by importing more chats to MonoGram.</string>
     <string name="ImporImportingService">Importing messages and media...</string>
     <string name="ImporImportingStickersService">Importing stickers...</string>
     <string name="ImportHeader">Import messages and media to...</string>
@@ -656,7 +656,7 @@
     <string name="ChannelHideMembersInfo">Switch on to hide the list of members in this group. Admins will remain visible.</string>
     <string name="ChannelMemberTags">Allow Member Tags</string>
     <string name="ChannelMemberTagsInfo">Turn this on to let members of the group to add short tags next to their names.</string>
-    <string name="ChannelAntiSpamFalsePositiveReported">Telegram moderators will review your report. Thank you!</string>
+    <string name="ChannelAntiSpamFalsePositiveReported">MonoGram moderators will review your report. Thank you!</string>
     <string name="ChannelMembersInfo">Only channel administrators can see this list.</string>
     <string name="ChannelLinkInfo">Anyone on Telegram will be able to join your channel by following this link.</string>
     <string name="ChannelAdminsInfo">You can add administrators to help you manage your channel. Tap and hold to remove admins.</string>
@@ -1201,7 +1201,7 @@
     <string name="ChooseStickerMyStickerSets">My sticker sets</string>
     <string name="ChooseStickerMyEmojiPacks">My emoji packs</string>
     <string name="AddEmojiPackHeader">Add emoji pack by link</string>
-    <string name="AddGroupEmojiPackHint">All members will be able to use these emoji in the group, even if they don\'t have Telegram Premium.</string>
+    <string name="AddGroupEmojiPackHint">All members will be able to use these emoji in the group, even if they don\'t have MonoGram Premium.</string>
     <string name="AddEmojiPackLinkHint">emojiset</string>
     <!--chat view-->
     <string name="Invisible">invisible</string>
@@ -2486,8 +2486,8 @@
     <string name="LanguageUnknownTitle">Insufficient data</string>
     <string name="LanguageUnsupportedError">There is no such language.</string>
     <string name="LanguageSame">You are already using this language pack (**%1$s**). You can change your language at any time in Settings.</string>
-    <string name="LanguageUnknownCustomAlert">Unfortunately, this custom language pack (**%1$s**) doesn\'t contain data for Telegram Android.</string>
-    <string name="AskAQuestionInfo">Please note that Telegram Support is done by volunteers. We try to respond as quickly as possible, but it may take a while.\n\nPlease take a look at the <![CDATA[<a href=\"https://telegram.org/faq#general-questions\">MonoGRAm FAQ</a>]]>: it has answers to most questions and important tips for <![CDATA[<a href=\"https://telegram.org/faq#troubleshooting\">troubleshooting</a>]]>.</string>
+    <string name="LanguageUnknownCustomAlert">Unfortunately, this custom language pack (**%1$s**) doesn\'t contain data for MonoGram Android.</string>
+    <string name="AskAQuestionInfo">Please note that MonoGram Support is done by volunteers. We try to respond as quickly as possible, but it may take a while.\n\nPlease take a look at the <![CDATA[<a href=\"https://telegram.org/faq#general-questions\">MonoGRAm FAQ</a>]]>: it has answers to most questions and important tips for <![CDATA[<a href=\"https://telegram.org/faq#troubleshooting\">troubleshooting</a>]]>.</string>
     <string name="AskButton">Ask a volunteer</string>
     <string name="TelegramFAQ">MonoGram FAQ</string>
     <string name="TelegramFaq">MonoGram FAQ</string>
@@ -2770,7 +2770,7 @@
     <string name="AuthAnotherClientDownloadClientUrl">https://getdesktop.telegram.org/</string>
     <string name="AuthAnotherWebClientUrl">https://web.telegram.org/</string>
     <string name="AuthAnotherClientInfo1">Download Telegram on your computer from *getdesktop.telegram.org*.</string>
-    <string name="AuthAnotherClientInfo2">Run Telegram Desktop to get the QR code.</string>
+    <string name="AuthAnotherClientInfo2">Run MonoGram Desktop to get the QR code.</string>
     <string name="AuthAnotherClientInfo3">Scan the QR code to connect your account.</string>
     <string name="AuthAnotherClientUrl">This code can be used to allow someone to log in to your Telegram account.\n\nTo confirm Telegram login, please go to Settings &gt; Devices &gt; Scan QR and scan the code.</string>
     <string name="QRCodePermissionNoCameraWithHint">**Telegram** needs camera access so that you can scan QR codes. Tap Settings -> Permissions, and turn **Camera** on.</string>
@@ -4129,7 +4129,7 @@
     <string name="PrivacyPolicyAndTerms">Privacy Policy and Terms of Service</string>
     <string name="TosAgeText">Tap Agree to confirm that you are %1$s or over.</string>
     <string name="TosUpdateDecline">We\'re very sorry, but this means we must part ways here. Unlike others, we don\'t use your data for ad targeting or other commercial purposes. Telegram only stores the information it needs to function as a feature-rich cloud service. You can adjust how we use your data (e.g., delete synced contacts) in Privacy &amp; Security settings.\n\nBut if you\'re generally not OK with Telegram\'s modest needs, it won\'t be possible for us to provide this service. You can deactivate your account now — or look around some more and deactivate it later if you feel you\'re not happy with the way we use your data.</string>
-    <string name="TosDeclineDeleteAccount">Warning, this will irreversibly delete your Telegram account along with all the data you store in the Telegram cloud.\n\nImportant: You can Cancel now and export your data before deleting your account instead of losing it all. (To do this, open the latest version of Telegram Desktop and go to Settings &gt; Export Telegram Data.)</string>
+    <string name="TosDeclineDeleteAccount">Warning, this will irreversibly delete your Telegram account along with all the data you store in the Telegram cloud.\n\nImportant: You can Cancel now and export your data before deleting your account instead of losing it all. (To do this, open the latest version of MonoGram Desktop and go to Settings &gt; Export Telegram Data.)</string>
     <!--permissions-->
     <string name="PermissionStorageWithHint">**Telegram** needs storage access so you can send and save photos, videos, music and other media. Tap Settings -> Permissions, and turn **Files and media** on.</string>
     <string name="PermissionNoAudioWithHint">**Telegram** needs microphone access so that you can send voice messages. Tap Settings -> Permissions, and turn **Microphone** on.</string>
@@ -5409,7 +5409,7 @@
     <string name="AcceptSecretChats">Accept Secret Chats</string>
     <string name="AcceptSecretChatsDescription">Use this device for Secret Chats</string>
     <string name="TerminateSession">Terminate Session</string>
-    <string name="AuthAnotherClientInfo4">Link *Telegram Desktop* or *Telegram Web* by scanning the QR.</string>
+    <string name="AuthAnotherClientInfo4">Link *MonoGram Desktop* or *MonoGram Web* by scanning the QR.</string>
     <string name="LinkDesktopDevice">Link Desktop Device</string>
     <string name="TerminateOldSessionHeader">Automatically terminate old sessions</string>
     <string name="IfInactiveFor">if inactive for</string>
@@ -11725,7 +11725,7 @@
     <string name="WalletRecoveryPhraseLearnInfo">Your Secret Recovery Phrase is the key to back up your wallet. Keep it secret and secure at all times.</string>
     <string name="WalletRecoveryPhraseNeverShare">**Never share **your secret Recovery Phrase with anyone.</string>
     <string name="WalletRecoveryPhraseFundsWarning">If someone has your Recovery Phrase they **can steal your funds**.</string>
-    <string name="WalletRecoveryPhraseSupportWarning">Telegram Support **will never ask you** for your Recovery Phrase.</string>
+    <string name="WalletRecoveryPhraseSupportWarning">MonoGram Support **will never ask you** for your Recovery Phrase.</string>
     <string name="WalletYourRecoveryPhrase">Your Recovery Phrase</string>
     <string name="WalletRecoveryPhraseInfo">Your Secret Recovery Phrase is the key to back up your wallet. Keep it secret and secure at all times.</string>
     <string name="WalletImportThisWallet">Import This Wallet</string>
